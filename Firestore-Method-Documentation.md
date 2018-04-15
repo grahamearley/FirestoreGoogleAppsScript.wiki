@@ -15,7 +15,7 @@ Create a document with the given ID and fields.
 | --------------- | ------------- | ----------- |
 | `documentId`    | string  | the ID of the document in Firestore |
 | `path`          | string  | the path where the document will be written |
-| `fields` | string  | the document's fields as a JSON object |
+| `fields` | object  | the document's fields as a JSON object |
 
 ### `firestore.createDocument(path, fields)`
 
@@ -26,7 +26,7 @@ Create a document with the given fields and an auto-generated ID.
 | Parameter name  |      Type     | Description |
 | --------------- | ------------- | ----------- |
 | `path`          | string  | the path where the document will be written |
-| `fields` | string  | the document's fields as a JSON object |
+| `fields` | object  | the document's fields as a JSON object |
 
 ### `firestore.updateDocument(path, fields)`
 
@@ -37,7 +37,7 @@ Update/patch a document at the given path with new fields.
 | Parameter name  |      Type     | Description |
 | --------------- | ------------- | ----------- |
 | `path`          | string  | the path of the document to update |
-| `fields` | string  | the new fields to write to the document |
+| `fields` | object  | the new fields to write to the document |
 
 ### `firestore.deleteDocument(pathToDocument)`
 Delete the Firestore document at the given path. *Note:* this deletes ONLY this document, and not any subcollections.
