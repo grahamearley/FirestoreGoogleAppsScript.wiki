@@ -58,3 +58,23 @@ Get fields from a document.
 | Parameter name  |      Type     | Description |
 | --------------- | ------------- | ----------- |
 | `path`          | string  | the path to the document |
+
+### `firestore.getDocuments(pathToCollection)`
+
+Get a list of all documents (in field-value JSON format) in a collection.
+
+**Returns:** an array of the documents in the collection
+
+| Parameter name  |      Type     | Description |
+| --------------- | ------------- | ----------- |
+| `pathToCollection` | string  | the path to the collection |
+
+### `firestore.getDocumentIds(pathToCollection)`
+
+Get a list of all IDs of the documents in a collection.
+
+**Returns:** an array of IDs of the documents in the collection
+
+| Parameter name  |      Type     | Description |
+| --------------- | ------------- | ----------- |
+| `pathToCollection` | string  | the path to the collection |
