@@ -51,9 +51,9 @@ Delete the Firestore document at the given path. *Note:* this deletes ONLY this 
 # Reading from Firestore
 ### `firestore.getDocument(path)`
 
-Get fields from a document.
+Get a document.
 
-**Returns:** an object mapping the document's fields to its values
+**Returns:** a document object.
 
 | Parameter name  |      Type     | Description |
 | --------------- | ------------- | ----------- |
@@ -61,7 +61,7 @@ Get fields from a document.
 
 ### `firestore.getDocuments(pathToCollection)`
 
-Get a list of all documents (in field-value JSON format) in a collection.
+Get a list of all documents in a collection.
 
 **Returns:** an array of the documents in the collection
 
