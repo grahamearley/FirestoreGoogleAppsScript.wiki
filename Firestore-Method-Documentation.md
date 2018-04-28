@@ -5,6 +5,8 @@ var firestore = FirestoreApp.getFirestore(email, key, projectId);
 
 This page documents the methods that belong to the Firestore object (referred to with `firestore`).
 
+**Library version:** 15
+
 # Updating / Writing to Firestore
 ### `firestore.createDocumentWithId(documentId, path, fields)`
 Create a document with the given ID and fields.
