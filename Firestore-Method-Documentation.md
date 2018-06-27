@@ -5,7 +5,7 @@ var firestore = FirestoreApp.getFirestore(email, key, projectId);
 
 This page documents the methods that belong to the Firestore object.
 
-**Library version:** 17
+**Library version:** 18
 
 ***
 
